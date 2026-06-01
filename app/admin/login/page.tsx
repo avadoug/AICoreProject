@@ -1,0 +1,3 @@
+import { login } from './server-actions';
+export const metadata={title:'Admin Login'};
+export default function Login({searchParams}:{searchParams:Promise<{error?:string}>}){ return <section className="mx-auto max-w-md px-4 py-16"><div className="glass rounded-3xl p-7"><p className="text-xs uppercase tracking-[.35em] text-cyan-200/60">Admin</p><h1 className="mt-3 font-display text-4xl chrome-text">Control Room</h1><form action={login} className="mt-7 space-y-4"><input className="input" required name="email" type="email" placeholder="Email"/><input className="input" required name="password" type="password" placeholder="Password"/><button className="btn btn-primary w-full">Enter dashboard</button></form></div></section> }

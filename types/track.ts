@@ -1,0 +1,1 @@
+export type Track = { id:string; title:string; slug:string; description:string|null; lyrics_or_notes:string|null; tags:string[]|null; mp3_url:string; cover_art_url:string|null; file_size:number|null; duration:number|null; play_count:number; download_count:number; is_featured:boolean; sort_order:number|null; random_seed:number|null; created_at:string; updated_at:string };
