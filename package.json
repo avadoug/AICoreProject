@@ -1,11 +1,25 @@
 {
-  "name": "ai-core-platform",
+  "name": "ai-core-radio",
   "version": "1.0.0",
   "private": true,
-  "scripts": { "dev": "next dev", "build": "next build", "start": "next start", "lint": "next lint" },
-  "dependencies": {
-    "@supabase/ssr": "latest", "@supabase/supabase-js": "latest", "clsx": "latest", "framer-motion": "latest",
-    "lucide-react": "latest", "next": "latest", "react": "latest", "react-dom": "latest", "tailwind-merge": "latest", "zod": "latest"
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
   },
-  "devDependencies": { "@types/node": "latest", "@types/react": "latest", "@types/react-dom": "latest", "autoprefixer": "latest", "eslint": "latest", "eslint-config-next": "latest", "postcss": "latest", "tailwindcss": "latest", "typescript": "latest" }
+  "dependencies": {
+    "@supabase/supabase-js": "latest",
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "eslint": "latest",
+    "eslint-config-next": "latest",
+    "typescript": "latest"
+  }
 }
